@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🔢 Numberle Kids - Fun Number Game! 🎮</title>
+    <link rel="stylesheet" href="./styles/style.css" />
+    <script src="./js/sceript.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>🔢 NUMBERLE KIDS 🎮</h1>
+      <p>Guess the 5-digit number and have fun! 🎉</p>
+    </header>
+
+    <main>
+      <div id="stats">
+        <div class="stat-box">
+          <div class="stat-number" id="gamesPlayed">0</div>
+          <div class="stat-label">Played</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-number" id="wins">0</div>
+          <div class="stat-label">Wins</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-number" id="losses">0</div>
+          <div class="stat-label">Losses</div>
+        </div>
+      </div>
+
+      <div id="game">
+        <div id="message"></div>
+        <div id="grid"></div>
+
+        <input
+          type="text"
+          id="guessInput"
+          maxlength="5"
+          placeholder="Type your 5-digit guess here"
+        />
+        <button id="submitGuess">🎯 Submit Guess</button>
+        <button id="restartBtn" class="hidden">🔄 Play Again</button>
+      </div>
+    </main>
+
+    <footer>
+      <p>🌟 © 2025 Numberle Kids Game 🌟</p>
+      <p>Made with 💖 for Young Learners!</p>
+      <p><a href="https://github.com" target="_blank">View on GitHub</a></p>
+    </footer>
+  </body>
+</html>
